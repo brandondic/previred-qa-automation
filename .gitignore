@@ -1,0 +1,14 @@
+# Maven
+/target/
+
+# IDEs
+/.settings/
+/.classpath
+/.project
+/.idea/
+*.iml
+
+
+# OS
+.DS_Store
+Thumbs.db
